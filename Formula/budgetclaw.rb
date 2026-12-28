@@ -5,21 +5,21 @@
 class Budgetclaw < Formula
   desc "Local spend monitor for Claude Code"
   homepage "https://roninforge.org/budgetclaw/"
-  version "1.7.166"
+  version "1.7.167"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.166/budgetclaw_1.7.166_darwin_amd64.tar.gz"
-      sha256 "4ab18e71e4f7b9535e535381161aa8432b00e673d538554a2b99ba7ad1756349"
+      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.167/budgetclaw_1.7.167_darwin_amd64.tar.gz"
+      sha256 "d0d839e3fdf9e693c337787a214d0c74e6109e49a087f4f4e91cf525d33e638b"
 
       define_method(:install) do
         bin.install "budgetclaw"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.166/budgetclaw_1.7.166_darwin_arm64.tar.gz"
-      sha256 "6c109473081f99a2389569b4eca6b5b703d14d0d0d1d8af6f745bd052d36e603"
+      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.167/budgetclaw_1.7.167_darwin_arm64.tar.gz"
+      sha256 "2c26c8610644a8a76757e49789e07128979620b75ee7aade658c4d705c175343"
 
       define_method(:install) do
         bin.install "budgetclaw"
@@ -29,15 +29,15 @@ class Budgetclaw < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.166/budgetclaw_1.7.166_linux_amd64.tar.gz"
-      sha256 "f3931a095cb3e389ff95add59ab20d052b0d295437776e8f124266ffdb555749"
+      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.167/budgetclaw_1.7.167_linux_amd64.tar.gz"
+      sha256 "49ca17ae33dd140b01eade850da37712036ae10b17b9ac3fca1dbb8180df0db9"
       define_method(:install) do
         bin.install "budgetclaw"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.166/budgetclaw_1.7.166_linux_arm64.tar.gz"
-      sha256 "adfa64305e85fa3b5aac425fd10b7e72c04de8fefde0ae2e6b95d04488e78b01"
+      url "https://github.com/RoninForge/budgetclaw/releases/download/v1.7.167/budgetclaw_1.7.167_linux_arm64.tar.gz"
+      sha256 "22642c38b1df8b3c957696247dfdc38786713c38c3227c796f1dc83ad596c25b"
       define_method(:install) do
         bin.install "budgetclaw"
       end
